@@ -223,11 +223,21 @@ AidMate is an educational prototype. It does not provide medical diagnosis, prof
 
 <div align="center">
 
-  **PARZIVAL283**
+  <h3>PARZIVAL283</h3>
 
-  CSE Student | AI & Machine Learning Enthusiast
+  **CSE Student | AI & Machine Learning Enthusiast**
 
-  [GitHub](https://github.com/PARZIVAL283) · [LinkedIn](www.linkedin.com/in/sourodip-das-gupta-3b97a62a6)
+  <a href="https://github.com/PARZIVAL283">
+    <img src="https://img.shields.io/badge/GitHub-PARZIVAL283-181717?style=for-the-badge&logo=github" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/sourodip-das-gupta-3b97a62a6/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+
+  <a href="mailto:sourodipdasgupta283@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 
 </div>
 

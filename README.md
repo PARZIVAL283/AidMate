@@ -227,7 +227,7 @@ AidMate is an educational prototype. It does not provide medical diagnosis, prof
 
   CSE Student | AI & Machine Learning Enthusiast
 
-  [GitHub](https://github.com/PARZIVAL283) · [LinkedIn](YOUR_LINKEDIN_URL)
+  [GitHub](https://github.com/PARZIVAL283) · [LinkedIn](www.linkedin.com/in/sourodip-das-gupta-3b97a62a6)
 
 </div>
 

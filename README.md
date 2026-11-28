@@ -8,9 +8,9 @@
 
   <br/>
 
-  <a href="YOUR_STREAMLIT_APP_URL">
-    <img src="https://img.shields.io/badge/Live_Demo-Try_AidMate-00A67E?style=for-the-badge&logo=streamlit&logoColor=white" />
-  </a>
+  <a href="https://aidmate-n5flqvu6h5a2s3yanuoumj.streamlit.app/">
+  <img src="https://img.shields.io/badge/Live_Demo-Try_AidMate-00A67E?style=for-the-badge&logo=streamlit&logoColor=white" />
+</a>
   <a href="https://github.com/PARZIVAL283/AidMate">
     <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" />
   </a>
@@ -232,8 +232,8 @@ AidMate is deployed using **Streamlit Community Cloud**.
 
 Deployment configuration:
 
-- **Repository:** `PARZIVAL283/AidMate`
-- **Main file:** `app.py`
+- **Live Application:** https://aidmate-n5flqvu6h5a2s3yanuoumj.streamlit.app/
+- **Repository:** https://github.com/PARZIVAL283/AidMate
 - **Platform:** Streamlit Community Cloud
 - **AI Provider:** Groq
 

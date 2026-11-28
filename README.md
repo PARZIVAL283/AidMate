@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/License-MIT-green" />
   </p>
 
-  **[Live Demo](YOUR_STREAMLIT_APP_URL) · [Report Bug](https://github.com/PARZIVAL283/AidMate/issues) · [Request Feature](https://github.com/PARZIVAL283/AidMate/issues)**
+  **[Live Demo](https://ai-resume-screening-n5flqvu6h5a2s3yanuoumj.streamlit.app/) · [Report Bug](https://github.com/PARZIVAL283/AidMate/issues) · [Request Feature](https://github.com/PARZIVAL283/AidMate/issues)**
 
 </div>
 
@@ -223,7 +223,7 @@ AidMate is an educational prototype. It does not provide medical diagnosis, prof
 
 <div align="center">
 
-  <h3>PARZIVAL283</h3>
+  <h3>Sourodip Das Gupta</h3>
 
   **CSE Student | AI & Machine Learning Enthusiast**
 

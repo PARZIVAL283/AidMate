@@ -1,26 +1,34 @@
-# 🚑 AidMate — AI-Powered First-Aid Guidance Assistant
+
+<!-- ===================================================== -->
+<!--                    AIDMATE README                     -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&lines=AI-Powered+First-Aid+Guidance;Making+First-Aid+Information+Accessible;Built+with+Python+%26+Groq" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00C9A7&center=true&vCenter=true&width=750&lines=AidMate+-+AI-Powered+First-Aid+Assistant;Making+First-Aid+Information+Accessible;Built+with+Python+%26+Groq" alt="AidMate Typing Animation"/>
 
-  **An intelligent web application that provides AI-generated general first-aid guidance for common emergency situations.**
+  <h3>🚑 AI-Powered First-Aid Guidance Assistant</h3>
+
+  <p>
+    An interactive AI-powered web application designed to make general first-aid information more accessible through natural language interaction.
+  </p>
 
   <br/>
 
   <a href="https://aidmate-n5flqvu6h5a2s3yanuoumj.streamlit.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-Try_AidMate-00A67E?style=for-the-badge&logo=streamlit&logoColor=white" />
-</a>
+    <img src="https://img.shields.io/badge/Live%20Demo-Try%20AidMate-00A67E?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"/>
+  </a>
+
   <a href="https://github.com/PARZIVAL283/AidMate">
-    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"/>
   </a>
 
   <br/><br/>
 
   ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
-  ![Streamlit](https://img.shields.io/badge/Streamlit-Web_App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-  ![Groq](https://img.shields.io/badge/Groq-AI_Inference-F55036?style=flat-square)
-  ![Status](https://img.shields.io/badge/Deployment-Live-success?style=flat-square)
+  ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20Application-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+  ![Groq](https://img.shields.io/badge/Groq-AI%20Inference-F55036?style=flat-square)
+  ![Deployment](https://img.shields.io/badge/Deployment-Streamlit%20Cloud-success?style=flat-square)
 
 </div>
 
@@ -28,27 +36,64 @@
 
 ## 📌 Project Overview
 
-**AidMate** is an AI-powered first-aid guidance assistant developed to make general first-aid information more accessible through an interactive web application.
+**AidMate** is an AI-powered first-aid guidance assistant developed to make general first-aid information easier to access through an interactive web application.
 
-Users can describe an incident in natural language or select from a list of common emergency situations. AidMate processes the input using the Groq API and generates relevant first-aid guidance along with an urgency indicator.
+Users can describe an incident in natural language or select from predefined common emergency scenarios. The application uses the Groq API to generate contextual first-aid information and presents an urgency indicator alongside the response.
 
-The application focuses on providing an intuitive experience that helps users access general educational first-aid information quickly.
+The project explores how Large Language Model (LLM) integration and conversational interfaces can improve access to general first-aid educational information.
 
 ### 🎯 Problem Statement
 
-During unexpected injuries or emergency situations, people may struggle to find relevant first-aid information quickly. Existing information can be scattered across different sources and may not always be easy to understand.
+During unexpected injuries or emergency situations, people may struggle to quickly find relevant and understandable first-aid information.
 
-AidMate explores how AI-powered natural language interaction can make general first-aid information easier to access through a simple web interface.
+Information is often scattered across different sources, making it difficult for users to identify relevant educational guidance in a stressful situation.
 
 ### 💡 Proposed Solution
 
-AidMate provides a conversational approach to accessing first-aid information:
+AidMate provides a simple AI-powered interface that allows users to:
 
-- Accepts user-described emergency situations.
-- Offers predefined common first-aid scenarios.
-- Uses an AI model through Groq to generate relevant guidance.
-- Displays urgency indicators to distinguish emergency, urgent, and general responses.
-- Provides a simple and accessible interface through Streamlit.
+- Describe an incident using natural language.
+- Select from predefined first-aid scenarios.
+- Receive AI-generated contextual first-aid information.
+- View an urgency indicator accompanying the generated response.
+- Access the application through a web-based interface.
+
+---
+
+## ✨ Key Features
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🤖 AI-Powered Guidance</h3>
+      <p>Generates contextual first-aid information using the Groq API.</p>
+    </td>
+    <td width="50%">
+      <h3>💬 Natural Language Input</h3>
+      <p>Allows users to describe an incident in their own words.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🩹 Predefined Scenarios</h3>
+      <p>Provides access to common situations such as cuts, burns, choking, fainting, and allergies.</p>
+    </td>
+    <td width="50%">
+      <h3>🚨 Urgency Indicators</h3>
+      <p>Displays an urgency category alongside generated guidance.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>⚡ Fast AI Inference</h3>
+      <p>Uses Groq-powered inference to generate AI responses.</p>
+    </td>
+    <td width="50%">
+      <h3>☁️ Cloud Deployment</h3>
+      <p>Accessible through Streamlit Community Cloud.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -56,54 +101,46 @@ AidMate provides a conversational approach to accessing first-aid information:
 
 <div align="center">
 
-  <!-- Add your recorded application GIF here -->
-  <img src="assets/aidmate-demo.gif" width="850" alt="AidMate application demonstration" />
+  <img src="assets/aidmate-demo.gif" width="90%" alt="AidMate Application Demonstration"/>
 
-  *A quick demonstration of the AidMate user experience.*
+  <p><i>Demonstration of the AidMate application workflow.</i></p>
 
 </div>
 
-> **Note:** Add your recorded GIF at `assets/aidmate-demo.gif`. Until then, you can replace this section with application screenshots.
+> **Note:** Upload your actual demonstration GIF to `assets/aidmate-demo.gif`. If you haven't recorded one yet, temporarily remove the image element to avoid a broken image.
 
 ---
 
-## ✨ Key Features
+## 🧠 System Architecture
 
-| Feature | Description |
-|---|---|
-| 🤖 AI-Powered Guidance | Generates contextual first-aid information using Groq |
-| 📝 Natural Language Input | Allows users to describe an incident in their own words |
-| 🩹 Common Emergency Scenarios | Includes cuts, burns, choking, fainting, allergies, and more |
-| 🚨 Urgency Indicators | Categorizes responses into emergency, urgent, and general guidance |
-| ⚡ Fast AI Inference | Uses Groq-powered model inference |
-| 🖥️ Interactive Interface | Built with Streamlit for a straightforward user experience |
-| ☁️ Cloud Deployment | Accessible through Streamlit Community Cloud |
+AidMate follows a straightforward application workflow connecting user input, the Streamlit interface, an AI utility layer, and the Groq API.
 
----
+```mermaid
+flowchart TD
+    A["User Input"] --> B["Streamlit Interface"]
+    B --> C["AI Utility Layer"]
+    C --> D["Groq API"]
+    D --> E["AI-Generated Guidance"]
+    E --> F["Urgency Indicator"]
+    F --> G["Display Results"]
 
-## 🧠 How It Works
-
-<div align="center">
-
-  ```mermaid
-  flowchart TD
-      A["User Input"] --> B["Streamlit Interface"]
-      B --> C["AI Utility Layer"]
-      C --> D["Groq API"]
-      D --> E["AI-Generated Guidance"]
-      E --> F["Urgency Identification"]
-      F --> G["Display Results"]
-  ```
-
-</div>
+    style A fill:#d1fae5,stroke:#059669,color:#064e3b
+    style D fill:#ffedd5,stroke:#ea580c,color:#7c2d12
+    style G fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+```
 
 ### Workflow Explanation
 
-1. **User Input:** The user describes an incident or selects a predefined situation.
-2. **Input Processing:** Streamlit collects and forwards the input to the AI utility module.
-3. **AI Inference:** The Groq API processes the request and generates relevant first-aid information.
-4. **Urgency Identification:** The application identifies the urgency category from the generated response.
-5. **Result Presentation:** The application displays the guidance and corresponding urgency indicator.
+| Step | Component | Responsibility |
+|---|---|---|
+| 01 | User Input | Collects the user's incident description or selected scenario |
+| 02 | Streamlit Interface | Handles user interaction and application presentation |
+| 03 | AI Utility Layer | Prepares the request and manages AI integration |
+| 04 | Groq API | Processes the request and generates an AI response |
+| 05 | Response Processing | Handles the generated response and urgency indicator |
+| 06 | Result Display | Presents the generated guidance through the interface |
+
+**Important:** The urgency indicator is an application-level indicator, not a clinically validated emergency assessment.
 
 ---
 
@@ -112,9 +149,9 @@ AidMate provides a conversational approach to accessing first-aid information:
 | Technology | Purpose |
 |---|---|
 | Python | Core application development |
-| Streamlit | Frontend and web application framework |
-| Groq API | AI-powered inference and response generation |
-| Python-dotenv | Environment variable management |
+| Streamlit | Interactive web interface |
+| Groq API | AI inference and response generation |
+| Python-dotenv | Local environment variable management |
 | Git | Version control |
 | GitHub | Source code hosting |
 | Streamlit Community Cloud | Application deployment |
@@ -126,26 +163,28 @@ AidMate provides a conversational approach to accessing first-aid information:
 ```text
 AidMate/
 │
-├── app.py                  # Main Streamlit application
+├── app.py
+│   └── Main Streamlit application
 │
 ├── utils/
 │   ├── __init__.py
-│   └── ai.py               # AI integration and response generation
+│   └── ai.py
+│       └── AI integration and response generation
 │
 ├── assets/
-│   └── aidmate-demo.gif    # Application demonstration
+│   └── aidmate-demo.gif
 │
-├── requirements.txt        # Project dependencies
-├── .gitignore              # Git ignored files
-├── .env                    # Local environment variables
-└── README.md               # Project documentation
+├── requirements.txt
+├── .gitignore
+├── .env
+└── README.md
 ```
 
 ---
 
-## ⚙️ Installation and Setup
+## ⚙️ Installation & Local Setup
 
-Follow these steps to run AidMate locally.
+Follow these steps to run AidMate on your local machine.
 
 ### 1. Clone the repository
 
@@ -165,7 +204,7 @@ cd AidMate
 python -m venv venv
 ```
 
-Activate the environment:
+Activate it:
 
 **Windows**
 
@@ -185,9 +224,9 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 5. Configure environment variables
+### 5. Configure your Groq API key
 
-Create a `.env` file in the project root directory:
+Create a `.env` file in the project root:
 
 ```env
 GROQ_API_KEY=your_groq_api_key
@@ -195,7 +234,7 @@ GROQ_API_KEY=your_groq_api_key
 
 Get your API key from the [Groq Console](https://console.groq.com/keys).
 
-### 6. Run the application
+### 6. Launch the application
 
 ```bash
 streamlit run app.py
@@ -209,20 +248,31 @@ http://localhost:8501
 
 ---
 
-## 🔐 Environment Configuration
+## 🔐 Environment Variables & Security
 
 AidMate uses an API key to communicate with the Groq service.
 
 | Variable | Description |
 |---|---|
-| `GROQ_API_KEY` | API key for Groq API access |
+| `GROQ_API_KEY` | API key used for Groq API access |
 
-**Security considerations:**
+### Security Practices
 
-- Never commit `.env` files to GitHub.
+- Never upload your `.env` file to GitHub.
 - Keep API credentials private.
-- Configure cloud deployment secrets through Streamlit Community Cloud.
-- Ensure `.env` is included in `.gitignore`.
+- Add `.env` and virtual environment directories to `.gitignore`.
+- Use Streamlit Secrets for cloud deployment.
+- Never expose API keys in application source code.
+
+Example `.gitignore`:
+
+```gitignore
+.env
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+```
 
 ---
 
@@ -230,60 +280,75 @@ AidMate uses an API key to communicate with the Groq service.
 
 AidMate is deployed using **Streamlit Community Cloud**.
 
-Deployment configuration:
+| Deployment Detail | Information |
+|---|---|
+| Application | [Launch AidMate](https://aidmate-n5flqvu6h5a2s3yanuoumj.streamlit.app/) |
+| Source Code | [GitHub Repository](https://github.com/PARZIVAL283/AidMate) |
+| Hosting Platform | Streamlit Community Cloud |
+| AI Provider | Groq |
 
-- **Live Application:** https://aidmate-n5flqvu6h5a2s3yanuoumj.streamlit.app/
-- **Repository:** https://github.com/PARZIVAL283/AidMate
-- **Platform:** Streamlit Community Cloud
-- **AI Provider:** Groq
-
-For your own deployment, connect your GitHub repository to Streamlit Community Cloud and configure the `GROQ_API_KEY` secret.
+For deployment, connect the GitHub repository to Streamlit Community Cloud and configure the `GROQ_API_KEY` under the application's Secrets settings.
 
 ---
 
 ## 🔮 Future Enhancements
+
+Potential improvements for future versions include:
 
 - [ ] Multilingual first-aid guidance.
 - [ ] Voice-based incident descriptions.
 - [ ] Improved emergency intent classification.
 - [ ] Integration with verified first-aid reference materials.
 - [ ] Expanded first-aid scenario coverage.
-- [ ] Enhanced accessibility and mobile responsiveness.
-- [ ] More robust safety validation and response evaluation.
+- [ ] Improved accessibility and mobile responsiveness.
+- [ ] Systematic safety testing and response evaluation.
+- [ ] Better handling of ambiguous or incomplete user descriptions.
 
 ---
 
 ## ⚠️ Medical Disclaimer
 
-AidMate is an educational prototype and is not a substitute for professional medical advice, diagnosis, or treatment.
+AidMate is an educational prototype designed to provide general AI-generated first-aid information. It is **not a substitute for professional medical advice, diagnosis, treatment, or emergency services**.
 
-The generated information is not clinically validated and should not be relied upon as the sole source of emergency instructions.
+AI-generated responses may be incomplete, inaccurate, or inappropriate for a particular situation. The application has not been established as a clinically validated medical decision-support system.
 
-**In a life-threatening emergency, contact your local emergency services immediately.** Never delay professional medical care to use this application. Always follow qualified medical professionals and official emergency-dispatcher instructions.
+- Do not rely on AidMate as the sole source of emergency instructions.
+- Do not delay professional medical assistance to use this application.
+- In a life-threatening emergency, contact local emergency services immediately.
+- Follow qualified healthcare professionals and official emergency-dispatcher instructions.
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 About the Developer
 
 <div align="center">
 
   <h2>Sourodip Das Gupta</h2>
 
-  **Computer Science & Engineering Student**  
-  AI & Machine Learning Enthusiast
+  **Computer Science & Engineering Student**
 
-  <br/>
+  Aspiring AI/ML Engineer | Python Developer
+
+  Interested in building practical AI-powered applications using Machine Learning, APIs, and Large Language Models.
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
 
   <a href="https://github.com/PARZIVAL283">
-    <img src="https://img.shields.io/badge/GitHub-PARZIVAL283-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-PARZIVAL283-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 
   <a href="https://www.linkedin.com/in/sourodip-das-gupta-3b97a62a6/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 
   <a href="mailto:sourodipdasgupta283@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 
 </div>
@@ -292,8 +357,8 @@ The generated information is not clinically validated and should not be relied u
 
 <div align="center">
 
-  **If you find this project interesting, consider giving it a ⭐!**
+  **⭐ If you find AidMate interesting, consider giving the repository a star!**
 
-  *Building technology with purpose.*
+  <p><i>Building technology with purpose.</i></p>
 
 </div>

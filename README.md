@@ -1,4 +1,28 @@
 
+<!-- Animated Header -->
+<div align="center">
+
+  <img width="100%"
+       src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:047857,100:00C9A7&height=230&section=header&text=AidMate&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=AI-Powered%20First-Aid%20Guidance%20Assistant&descSize=18&descAlignY=60&animation=fadeIn"
+       alt="AidMate Animated Header"/>
+
+  <p align="center">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00C9A7&center=true&vCenter=true&width=700&lines=AI-Powered+First-Aid+Guidance;Making+First-Aid+Information+Accessible;Powered+by+Python+%26+Groq;Built+with+Streamlit" alt="Typing animation"/>
+  </p>
+
+  <p>
+    <a href="https://aidmate-n5flqvu6h5a2s3yanuoumj.streamlit.app/">
+      <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-00A67E?style=for-the-badge&logo=streamlit&logoColor=white"/>
+    </a>
+    <a href="https://github.com/PARZIVAL283/AidMate">
+      <img src="https://img.shields.io/badge/⭐_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    </a>
+  </p>
+
+</div>
+
+---
+
 <!-- ===================================================== -->
 <!--                    AIDMATE README                     -->
 <!-- ===================================================== -->
@@ -362,3 +386,24 @@ AI-generated responses may be incomplete, inaccurate, or inappropriate for a par
   <p><i>Building technology with purpose.</i></p>
 
 </div>
+
+
+<!-- Animated Footer -->
+<div align="center">
+
+  <h3>💚 Thanks for visiting AidMate!</h3>
+
+  <p>
+    <i>Making useful first-aid information more accessible through AI.</i>
+  </p>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=500&lines=Built+with+Python;Powered+by+Groq;Designed+with+Purpose" alt="Footer typing animation"/>
+
+  <br/>
+
+  <img width="100%"
+       src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,50:047857,100:064E3B&height=120&section=footer"
+       alt="AidMate Animated Footer"/>
+
+</div>
+
